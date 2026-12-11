@@ -7,7 +7,7 @@ Proyecto final de **Programación V (ISB 6-1)**, Universidad Tecnológica Costar
 
 **Integrantes:**
 - Joshua Gabriel Quesada Molina
-- Bryan Alvarado Hidalgo
+- Bryan José Alvarado Hidalgo
 - Gustavo Alonso Aguilar
 
 ## Descripción
