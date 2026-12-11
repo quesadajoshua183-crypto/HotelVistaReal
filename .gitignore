@@ -361,3 +361,5 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+# Ejecutable publicado (se entrega en uvirtual, no en el repositorio)
+Ejecutable/
