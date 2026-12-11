@@ -1,0 +1,5 @@
+{
+  "NombreHotel": "Hotel Vista Real",
+  "CadenaConexion": "Server=localhost\\SQLEXPRESS;Database=HotelVistaRealDB;Trusted_Connection=True;TrustServerCertificate=True;",
+  "Impuesto": 0.13
+}
